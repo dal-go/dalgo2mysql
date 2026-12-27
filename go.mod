@@ -5,8 +5,8 @@ go 1.27.0
 toolchain go1.27.5
 
 require (
-	github.com/dal-go/dalgo v0.105.6
-	github.com/dal-go/dalgo2sql v0.32.18
+	github.com/dal-go/dalgo v0.105.7
+	github.com/dal-go/dalgo2sql v0.32.20
 	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
 	github.com/go-sql-driver/mysql v1.11.0
 )
